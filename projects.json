@@ -1,0 +1,34 @@
+{
+  "greeting": "Hey, I'm Alex. I build the tools I'm missing.",
+  "site": "https://alex-ai.me",
+  "openSource": [
+    {
+      "repo": "Fireyize/ContextHUD",
+      "name": "ContextHUD",
+      "logo": "contexthud.png",
+      "colors": ["#8ff0b0", "#22c55e"],
+      "line": "Live context and cache meter for T3 Code."
+    }
+  ],
+  "privateTools": [
+    {
+      "name": "Switchboard",
+      "logo": "switchboard.png",
+      "colors": ["#8fc2ff", "#2f7bff"],
+      "line": "Because I kept losing track of my agents."
+    },
+    {
+      "name": "Home server",
+      "logo": "homeserver.png",
+      "colors": ["#a8f5c8", "#3ccf7a"],
+      "line": "Repairs itself, so I don't have to babysit it."
+    },
+    {
+      "name": "Dropgrid CRM",
+      "logo": "crm.png",
+      "colors": ["#d8a8ff", "#9b4dff"],
+      "line": "Does the research, so I can write the emails myself."
+    }
+  ],
+  "moreLine": "…and many more 😉"
+}
