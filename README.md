@@ -17,6 +17,6 @@
 
 <a href="https://alex-ai.me"><img src="assets/tile-switchboard.svg" width="262" alt="Switchboard: Because I kept losing track of my agents."></a>&nbsp;&nbsp;<a href="https://alex-ai.me"><img src="assets/tile-home-server.svg" width="262" alt="Home server: Repairs itself, so I don't have to babysit it."></a>&nbsp;&nbsp;<a href="https://alex-ai.me"><img src="assets/tile-dropgrid-crm.svg" width="262" alt="Dropgrid CRM: Does the research, so I can write the emails myself."></a>
 
-<sub>…and many more 😉</sub>
+…and many more 😉
 
 </div>

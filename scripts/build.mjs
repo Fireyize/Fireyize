@@ -176,7 +176,7 @@ ${open.join(gap)}
 <img src="assets/label-private.svg" height="46" alt="Private tools">
 
 ${priv.join(gap)}
-${cfg.moreLine ? `\n<sub>${esc(cfg.moreLine)}</sub>\n` : ''}
+${cfg.moreLine ? `\n${esc(cfg.moreLine)}\n` : ''}
 </div>
 `;
 fs.writeFileSync(path.join(root, 'README.md'), readme);
